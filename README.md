@@ -1,6 +1,6 @@
 # Minha Primeira Lista de Tarefas
 
-Um projeto simples de exemplo para pratcar Pull Requests no GitHub.
+Um projeto simples de exemplo para praticar Pull Requests no GitHub.
 
 ## Sobre
 
